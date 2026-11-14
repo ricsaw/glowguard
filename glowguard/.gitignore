@@ -1,0 +1,38 @@
+# Secrets (API keys, HF token)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Built frontend copied into the backend image
+backend/static/
+
+# Hugging Face / model caches and downloaded data
+.cache/
+huggingface/
+*.parquet
+backend/data_cache/
+
+# Docker
+docker-compose.override.yml
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,13 @@
+services:
+  glowguard:
+    build: .
+    ports: ["8000:8000"]
+    volumes: ["hfcache:/root/.cache/huggingface"]   # keep the downloaded dataset between restarts
+    environment:
+      GLOWGUARD_SOURCE: ${GLOWGUARD_SOURCE:-demo}       # demo | hf
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}         # optional: LLM-grounded explanations
+      GLOWGUARD_RATE_LIMIT: ${GLOWGUARD_RATE_LIMIT:-30}
+      HF_TOKEN: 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
+
+volumes:
+  hfcache:

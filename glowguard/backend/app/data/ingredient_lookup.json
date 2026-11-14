@@ -1,0 +1,17 @@
+{
+  "_note": "Category -> known INCI names / common names. Primary normalizer method. Extend from the dataset's most common ingredients.",
+  "retinoid": ["retinol", "retinal", "retinaldehyde", "retinyl palmitate", "retinyl acetate", "retinyl retinoate", "tretinoin", "adapalene", "tazarotene", "hydroxypinacolone retinoate", "retinoic acid", "retinoid"],
+  "aha": ["glycolic acid", "lactic acid", "mandelic acid", "aha", "alpha hydroxy acid", "alpha-hydroxy acid"],
+  "bha": ["salicylic acid", "betaine salicylate", "bha", "beta hydroxy acid", "beta-hydroxy acid"],
+  "vitamin_c": ["ascorbic acid", "l-ascorbic acid", "ascorbyl glucoside", "sodium ascorbyl phosphate", "magnesium ascorbyl phosphate", "ascorbyl palmitate", "tetrahexyldecyl ascorbate", "3-o-ethyl ascorbic acid", "ethyl ascorbic acid", "vitamin c"],
+  "benzoyl_peroxide": ["benzoyl peroxide"],
+  "niacinamide": ["niacinamide", "nicotinamide", "vitamin b3"],
+  "copper_peptides": ["copper tripeptide-1", "copper peptide", "copper peptides", "ghk-cu"],
+  "peptides": ["palmitoyl tripeptide-1", "palmitoyl tetrapeptide-7", "acetyl hexapeptide-8", "palmitoyl pentapeptide-4", "matrixyl", "peptide", "peptides"],
+  "hyaluronic_acid": ["hyaluronic acid", "sodium hyaluronate", "hydrolyzed hyaluronic acid", "sodium acetylated hyaluronate"],
+  "ceramides": ["ceramide np", "ceramide ap", "ceramide eop", "ceramide ng", "ceramide ns", "ceramide"],
+  "fragrance": ["fragrance", "parfum", "linalool", "limonene", "geraniol", "citronellol", "eugenol"],
+  "alcohol_denat": ["alcohol denat", "sd alcohol", "denatured alcohol", "sd alcohol 40-b"],
+  "mineral_sunscreen": ["zinc oxide", "titanium dioxide"],
+  "chemical_sunscreen": ["avobenzone", "octocrylene", "homosalate", "octisalate", "oxybenzone", "octinoxate", "tinosorb s", "bemotrizinol", "uvinul a plus"]
+}

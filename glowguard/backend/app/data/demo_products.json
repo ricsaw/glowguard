@@ -1,0 +1,2852 @@
+[
+ {
+  "id": "demo-000",
+  "name": "Gentle Ceramide Cleanser",
+  "brand": "Lumera",
+  "price": 21.92,
+  "category": "Cleanser",
+  "description": "Low-foam cleanser that supports the skin barrier with ceramides.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Cocamidopropyl Betaine",
+   "Ceramide NP",
+   "Ceramide AP",
+   "Ceramide EOP",
+   "Sodium Hyaluronate",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "dry",
+   "sensitive",
+   "normal"
+  ],
+  "rating": 2.71,
+  "reviews": [
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Not for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-001",
+  "name": "Gentle Ceramide Cleanser (Travel)",
+  "brand": "Aquila",
+  "price": 11.42,
+  "category": "Cleanser",
+  "description": "Low-foam cleanser that supports the skin barrier with ceramides.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Cocamidopropyl Betaine",
+   "Ceramide NP",
+   "Ceramide AP",
+   "Ceramide EOP",
+   "Sodium Hyaluronate",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "dry",
+   "sensitive",
+   "normal"
+  ],
+  "rating": 3.57,
+  "reviews": [
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 5,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Felt a bit irritating at first."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-002",
+  "name": "Gentle Ceramide Cleanser (Plus)",
+  "brand": "Lumera",
+  "price": 10.64,
+  "category": "Cleanser",
+  "description": "Low-foam cleanser that supports the skin barrier with ceramides.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Cocamidopropyl Betaine",
+   "Ceramide NP",
+   "Ceramide AP",
+   "Ceramide EOP",
+   "Sodium Hyaluronate",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "dry",
+   "sensitive",
+   "normal"
+  ],
+  "rating": 2.86,
+  "reviews": [
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Not for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-003",
+  "name": "Clear Foaming Cleanser",
+  "brand": "Aquila",
+  "price": 15.08,
+  "category": "Cleanser",
+  "description": "Foaming cleanser with salicylic acid to help clear oily, blemish-prone skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Sodium Cocoyl Isethionate",
+   "Salicylic Acid 0.5%",
+   "Zinc PCA",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "rating": 2.71,
+  "reviews": [
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Works well for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-004",
+  "name": "Clear Foaming Cleanser (Travel)",
+  "brand": "Lumera",
+  "price": 17.72,
+  "category": "Cleanser",
+  "description": "Foaming cleanser with salicylic acid to help clear oily, blemish-prone skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Sodium Cocoyl Isethionate",
+   "Salicylic Acid 0.5%",
+   "Zinc PCA",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "rating": 2.86,
+  "reviews": [
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Not for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-005",
+  "name": "Clear Foaming Cleanser (Plus)",
+  "brand": "Aquila",
+  "price": 13.42,
+  "category": "Cleanser",
+  "description": "Foaming cleanser with salicylic acid to help clear oily, blemish-prone skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Sodium Cocoyl Isethionate",
+   "Salicylic Acid 0.5%",
+   "Zinc PCA",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "rating": 2.71,
+  "reviews": [
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 5,
+    "text": "Works well for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-006",
+  "name": "Hydra Hyaluronic Serum",
+  "brand": "Lumera",
+  "price": 27.69,
+  "category": "Serum",
+  "description": "Lightweight hydrating serum with multiple weights of hyaluronic acid.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Sodium Hyaluronate",
+   "Hydrolyzed Hyaluronic Acid",
+   "Panthenol",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [],
+  "rating": 3.71,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Works well for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-007",
+  "name": "Hydra Hyaluronic Serum (Travel)",
+  "brand": "Aquila",
+  "price": 23.75,
+  "category": "Serum",
+  "description": "Lightweight hydrating serum with multiple weights of hyaluronic acid.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Sodium Hyaluronate",
+   "Hydrolyzed Hyaluronic Acid",
+   "Panthenol",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [],
+  "rating": 3.0,
+  "reviews": [
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-008",
+  "name": "Hydra Hyaluronic Serum (Plus)",
+  "brand": "Lumera",
+  "price": 23.53,
+  "category": "Serum",
+  "description": "Lightweight hydrating serum with multiple weights of hyaluronic acid.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Sodium Hyaluronate",
+   "Hydrolyzed Hyaluronic Acid",
+   "Panthenol",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [],
+  "rating": 3.43,
+  "reviews": [
+   {
+    "skin_type": "sensitive",
+    "rating": 5,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Works well for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-009",
+  "name": "Clarity Niacinamide Serum",
+  "brand": "Aquila",
+  "price": 12.6,
+  "category": "Serum",
+  "description": "Niacinamide serum to help with the look of pores, oil, and uneven tone.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Niacinamide 10%",
+   "Zinc PCA",
+   "Propanediol",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "oily",
+   "combination",
+   "normal"
+  ],
+  "rating": 3.29,
+  "reviews": [
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 5,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Felt a bit irritating at first."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-010",
+  "name": "Clarity Niacinamide Serum (Travel)",
+  "brand": "Lumera",
+  "price": 13.15,
+  "category": "Serum",
+  "description": "Niacinamide serum to help with the look of pores, oil, and uneven tone.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Niacinamide 10%",
+   "Zinc PCA",
+   "Propanediol",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "oily",
+   "combination",
+   "normal"
+  ],
+  "rating": 3.0,
+  "reviews": [
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 5,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-011",
+  "name": "Clarity Niacinamide Serum (Plus)",
+  "brand": "Aquila",
+  "price": 13.65,
+  "category": "Serum",
+  "description": "Niacinamide serum to help with the look of pores, oil, and uneven tone.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Niacinamide 10%",
+   "Zinc PCA",
+   "Propanediol",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "oily",
+   "combination",
+   "normal"
+  ],
+  "rating": 3.14,
+  "reviews": [
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-012",
+  "name": "Bright Vitamin C Serum",
+  "brand": "Lumera",
+  "price": 39.15,
+  "category": "Serum",
+  "description": "Vitamin C antioxidant serum for dullness and dark spots.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "L-Ascorbic Acid 15%",
+   "Ferulic Acid",
+   "Tocopherol",
+   "Propanediol"
+  ],
+  "skin_types": [
+   "normal",
+   "oily",
+   "combination"
+  ],
+  "rating": 3.71,
+  "reviews": [
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 5,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 5,
+    "text": "Gentle and easy to use."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-013",
+  "name": "Bright Vitamin C Serum (Travel)",
+  "brand": "Aquila",
+  "price": 48.86,
+  "category": "Serum",
+  "description": "Vitamin C antioxidant serum for dullness and dark spots.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "L-Ascorbic Acid 15%",
+   "Ferulic Acid",
+   "Tocopherol",
+   "Propanediol"
+  ],
+  "skin_types": [
+   "normal",
+   "oily",
+   "combination"
+  ],
+  "rating": 2.86,
+  "reviews": [
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Works well for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-014",
+  "name": "Bright Vitamin C Serum (Plus)",
+  "brand": "Lumera",
+  "price": 19.43,
+  "category": "Serum",
+  "description": "Vitamin C antioxidant serum for dullness and dark spots.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "L-Ascorbic Acid 15%",
+   "Ferulic Acid",
+   "Tocopherol",
+   "Propanediol"
+  ],
+  "skin_types": [
+   "normal",
+   "oily",
+   "combination"
+  ],
+  "rating": 3.0,
+  "reviews": [
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-015",
+  "name": "Renew Retinol Serum",
+  "brand": "Aquila",
+  "price": 36.99,
+  "category": "Serum",
+  "description": "Night serum with retinol for fine lines and texture.",
+  "ingredients_raw": [
+   "Squalane",
+   "Caprylic/Capric Triglyceride",
+   "Retinol 0.3%",
+   "Tocopherol",
+   "Bisabolol"
+  ],
+  "skin_types": [
+   "normal",
+   "oily",
+   "combination"
+  ],
+  "rating": 2.86,
+  "reviews": [
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 1,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Works well for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-016",
+  "name": "Renew Retinol Serum (Travel)",
+  "brand": "Lumera",
+  "price": 31.08,
+  "category": "Serum",
+  "description": "Night serum with retinol for fine lines and texture.",
+  "ingredients_raw": [
+   "Squalane",
+   "Caprylic/Capric Triglyceride",
+   "Retinol 0.3%",
+   "Tocopherol",
+   "Bisabolol"
+  ],
+  "skin_types": [
+   "normal",
+   "oily",
+   "combination"
+  ],
+  "rating": 3.29,
+  "reviews": [
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 5,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-017",
+  "name": "Renew Retinol Serum (Plus)",
+  "brand": "Aquila",
+  "price": 17.48,
+  "category": "Serum",
+  "description": "Night serum with retinol for fine lines and texture.",
+  "ingredients_raw": [
+   "Squalane",
+   "Caprylic/Capric Triglyceride",
+   "Retinol 0.3%",
+   "Tocopherol",
+   "Bisabolol"
+  ],
+  "skin_types": [
+   "normal",
+   "oily",
+   "combination"
+  ],
+  "rating": 3.29,
+  "reviews": [
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-018",
+  "name": "Glow Glycolic Toner",
+  "brand": "Lumera",
+  "price": 14.88,
+  "category": "Toner",
+  "description": "Exfoliating toner with glycolic acid for dullness and rough texture.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Glycolic Acid 7%",
+   "Sodium Hydroxide",
+   "Aloe Barbadensis Leaf Juice",
+   "Fragrance"
+  ],
+  "skin_types": [
+   "oily",
+   "normal"
+  ],
+  "rating": 2.71,
+  "reviews": [
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Not for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-019",
+  "name": "Glow Glycolic Toner (Travel)",
+  "brand": "Aquila",
+  "price": 20.72,
+  "category": "Toner",
+  "description": "Exfoliating toner with glycolic acid for dullness and rough texture.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Glycolic Acid 7%",
+   "Sodium Hydroxide",
+   "Aloe Barbadensis Leaf Juice",
+   "Fragrance"
+  ],
+  "skin_types": [
+   "oily",
+   "normal"
+  ],
+  "rating": 3.0,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-020",
+  "name": "Glow Glycolic Toner (Plus)",
+  "brand": "Lumera",
+  "price": 24.23,
+  "category": "Toner",
+  "description": "Exfoliating toner with glycolic acid for dullness and rough texture.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Glycolic Acid 7%",
+   "Sodium Hydroxide",
+   "Aloe Barbadensis Leaf Juice",
+   "Fragrance"
+  ],
+  "skin_types": [
+   "oily",
+   "normal"
+  ],
+  "rating": 3.0,
+  "reviews": [
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-021",
+  "name": "Pore BHA Liquid",
+  "brand": "Aquila",
+  "price": 25.53,
+  "category": "Exfoliant",
+  "description": "Leave-on salicylic acid exfoliant for clogged pores and breakouts.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Salicylic Acid 2%",
+   "Butylene Glycol",
+   "Green Tea Leaf Extract",
+   "Sodium Hydroxide"
+  ],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "rating": 2.86,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-022",
+  "name": "Pore BHA Liquid (Travel)",
+  "brand": "Lumera",
+  "price": 31.65,
+  "category": "Exfoliant",
+  "description": "Leave-on salicylic acid exfoliant for clogged pores and breakouts.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Salicylic Acid 2%",
+   "Butylene Glycol",
+   "Green Tea Leaf Extract",
+   "Sodium Hydroxide"
+  ],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "rating": 3.0,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-023",
+  "name": "Pore BHA Liquid (Plus)",
+  "brand": "Aquila",
+  "price": 26.94,
+  "category": "Exfoliant",
+  "description": "Leave-on salicylic acid exfoliant for clogged pores and breakouts.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Salicylic Acid 2%",
+   "Butylene Glycol",
+   "Green Tea Leaf Extract",
+   "Sodium Hydroxide"
+  ],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "rating": 2.71,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Works well for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-024",
+  "name": "Spot Benzoyl Peroxide Gel",
+  "brand": "Lumera",
+  "price": 14.76,
+  "category": "Treatment",
+  "description": "Targeted benzoyl peroxide gel for breakouts.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Benzoyl Peroxide 5%",
+   "Carbomer",
+   "Sodium Hydroxide"
+  ],
+  "skin_types": [
+   "oily"
+  ],
+  "rating": 3.29,
+  "reviews": [
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 5,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-025",
+  "name": "Spot Benzoyl Peroxide Gel (Travel)",
+  "brand": "Aquila",
+  "price": 11.81,
+  "category": "Treatment",
+  "description": "Targeted benzoyl peroxide gel for breakouts.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Benzoyl Peroxide 5%",
+   "Carbomer",
+   "Sodium Hydroxide"
+  ],
+  "skin_types": [
+   "oily"
+  ],
+  "rating": 2.86,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 5,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Works well for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-026",
+  "name": "Spot Benzoyl Peroxide Gel (Plus)",
+  "brand": "Lumera",
+  "price": 8.79,
+  "category": "Treatment",
+  "description": "Targeted benzoyl peroxide gel for breakouts.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Benzoyl Peroxide 5%",
+   "Carbomer",
+   "Sodium Hydroxide"
+  ],
+  "skin_types": [
+   "oily"
+  ],
+  "rating": 2.71,
+  "reviews": [
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-027",
+  "name": "Barrier Repair Cream",
+  "brand": "Aquila",
+  "price": 26.33,
+  "category": "Moisturizer",
+  "description": "Rich fragrance-free cream with ceramides for dry, sensitive skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Ceramide NP",
+   "Ceramide AP",
+   "Ceramide EOP",
+   "Sodium Hyaluronate",
+   "Cholesterol",
+   "Shea Butter",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "rating": 3.0,
+  "reviews": [
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 2,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Not for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-028",
+  "name": "Barrier Repair Cream (Travel)",
+  "brand": "Lumera",
+  "price": 26.46,
+  "category": "Moisturizer",
+  "description": "Rich fragrance-free cream with ceramides for dry, sensitive skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Ceramide NP",
+   "Ceramide AP",
+   "Ceramide EOP",
+   "Sodium Hyaluronate",
+   "Cholesterol",
+   "Shea Butter",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "rating": 3.0,
+  "reviews": [
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 5,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-029",
+  "name": "Barrier Repair Cream (Plus)",
+  "brand": "Aquila",
+  "price": 14.5,
+  "category": "Moisturizer",
+  "description": "Rich fragrance-free cream with ceramides for dry, sensitive skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Ceramide NP",
+   "Ceramide AP",
+   "Ceramide EOP",
+   "Sodium Hyaluronate",
+   "Cholesterol",
+   "Shea Butter",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "rating": 3.14,
+  "reviews": [
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-030",
+  "name": "Oil-Free Gel Moisturizer",
+  "brand": "Lumera",
+  "price": 9.98,
+  "category": "Moisturizer",
+  "description": "Lightweight gel moisturizer for oily and combination skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Sodium Hyaluronate",
+   "Dimethicone",
+   "Niacinamide 2%",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "rating": 3.29,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Felt a bit irritating at first."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-031",
+  "name": "Oil-Free Gel Moisturizer (Travel)",
+  "brand": "Aquila",
+  "price": 16.58,
+  "category": "Moisturizer",
+  "description": "Lightweight gel moisturizer for oily and combination skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Sodium Hyaluronate",
+   "Dimethicone",
+   "Niacinamide 2%",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "rating": 2.71,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 5,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-032",
+  "name": "Oil-Free Gel Moisturizer (Plus)",
+  "brand": "Lumera",
+  "price": 13.76,
+  "category": "Moisturizer",
+  "description": "Lightweight gel moisturizer for oily and combination skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Sodium Hyaluronate",
+   "Dimethicone",
+   "Niacinamide 2%",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "rating": 3.0,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-033",
+  "name": "Mineral Daily SPF 30",
+  "brand": "Aquila",
+  "price": 16.56,
+  "category": "Sunscreen",
+  "description": "Mineral sunscreen with zinc oxide, free of chemical filters.",
+  "ingredients_raw": [
+   "Zinc Oxide 18%",
+   "Caprylic/Capric Triglyceride",
+   "Squalane",
+   "Tocopherol"
+  ],
+  "skin_types": [
+   "sensitive",
+   "normal",
+   "dry"
+  ],
+  "rating": 3.43,
+  "reviews": [
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 5,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-034",
+  "name": "Mineral Daily SPF 30 (Travel)",
+  "brand": "Lumera",
+  "price": 21.15,
+  "category": "Sunscreen",
+  "description": "Mineral sunscreen with zinc oxide, free of chemical filters.",
+  "ingredients_raw": [
+   "Zinc Oxide 18%",
+   "Caprylic/Capric Triglyceride",
+   "Squalane",
+   "Tocopherol"
+  ],
+  "skin_types": [
+   "sensitive",
+   "normal",
+   "dry"
+  ],
+  "rating": 3.14,
+  "reviews": [
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-035",
+  "name": "Mineral Daily SPF 30 (Plus)",
+  "brand": "Aquila",
+  "price": 33.55,
+  "category": "Sunscreen",
+  "description": "Mineral sunscreen with zinc oxide, free of chemical filters.",
+  "ingredients_raw": [
+   "Zinc Oxide 18%",
+   "Caprylic/Capric Triglyceride",
+   "Squalane",
+   "Tocopherol"
+  ],
+  "skin_types": [
+   "sensitive",
+   "normal",
+   "dry"
+  ],
+  "rating": 3.71,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 5,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-036",
+  "name": "Sheer Fluid SPF 50",
+  "brand": "Lumera",
+  "price": 24.17,
+  "category": "Sunscreen",
+  "description": "Sheer chemical sunscreen with a lightweight finish.",
+  "ingredients_raw": [
+   "Aqua",
+   "Avobenzone",
+   "Octocrylene",
+   "Homosalate",
+   "Octisalate",
+   "Niacinamide",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "normal",
+   "oily",
+   "combination"
+  ],
+  "rating": 3.29,
+  "reviews": [
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Works well for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-037",
+  "name": "Sheer Fluid SPF 50 (Travel)",
+  "brand": "Aquila",
+  "price": 15.74,
+  "category": "Sunscreen",
+  "description": "Sheer chemical sunscreen with a lightweight finish.",
+  "ingredients_raw": [
+   "Aqua",
+   "Avobenzone",
+   "Octocrylene",
+   "Homosalate",
+   "Octisalate",
+   "Niacinamide",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "normal",
+   "oily",
+   "combination"
+  ],
+  "rating": 3.0,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Works well for me."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-038",
+  "name": "Sheer Fluid SPF 50 (Plus)",
+  "brand": "Lumera",
+  "price": 14.34,
+  "category": "Sunscreen",
+  "description": "Sheer chemical sunscreen with a lightweight finish.",
+  "ingredients_raw": [
+   "Aqua",
+   "Avobenzone",
+   "Octocrylene",
+   "Homosalate",
+   "Octisalate",
+   "Niacinamide",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "normal",
+   "oily",
+   "combination"
+  ],
+  "rating": 3.0,
+  "reviews": [
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-039",
+  "name": "Peptide Firming Cream",
+  "brand": "Aquila",
+  "price": 49.03,
+  "category": "Moisturizer",
+  "description": "Peptide cream aimed at fine lines and firmness.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Palmitoyl Tripeptide-1",
+   "Palmitoyl Tetrapeptide-7",
+   "Copper Tripeptide-1",
+   "Shea Butter",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "rating": 3.14,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-040",
+  "name": "Peptide Firming Cream (Travel)",
+  "brand": "Lumera",
+  "price": 52.49,
+  "category": "Moisturizer",
+  "description": "Peptide cream aimed at fine lines and firmness.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Palmitoyl Tripeptide-1",
+   "Palmitoyl Tetrapeptide-7",
+   "Copper Tripeptide-1",
+   "Shea Butter",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "rating": 2.71,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-041",
+  "name": "Peptide Firming Cream (Plus)",
+  "brand": "Aquila",
+  "price": 20.74,
+  "category": "Moisturizer",
+  "description": "Peptide cream aimed at fine lines and firmness.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Palmitoyl Tripeptide-1",
+   "Palmitoyl Tetrapeptide-7",
+   "Copper Tripeptide-1",
+   "Shea Butter",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "rating": 2.71,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-042",
+  "name": "Calm Soothing Cream",
+  "brand": "Lumera",
+  "price": 11.63,
+  "category": "Moisturizer",
+  "description": "Soothing fragrance-free cream for redness-prone, sensitive skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Centella Asiatica Extract",
+   "Panthenol",
+   "Ceramide NP",
+   "Allantoin",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "sensitive"
+  ],
+  "rating": 3.0,
+  "reviews": [
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-043",
+  "name": "Calm Soothing Cream (Travel)",
+  "brand": "Aquila",
+  "price": 17.76,
+  "category": "Moisturizer",
+  "description": "Soothing fragrance-free cream for redness-prone, sensitive skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Centella Asiatica Extract",
+   "Panthenol",
+   "Ceramide NP",
+   "Allantoin",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "sensitive"
+  ],
+  "rating": 2.29,
+  "reviews": [
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 2,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-044",
+  "name": "Calm Soothing Cream (Plus)",
+  "brand": "Lumera",
+  "price": 26.31,
+  "category": "Moisturizer",
+  "description": "Soothing fragrance-free cream for redness-prone, sensitive skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Centella Asiatica Extract",
+   "Panthenol",
+   "Ceramide NP",
+   "Allantoin",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "sensitive"
+  ],
+  "rating": 2.71,
+  "reviews": [
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 1,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-045",
+  "name": "Rose Day Cream",
+  "brand": "Aquila",
+  "price": 12.95,
+  "category": "Moisturizer",
+  "description": "Lightly scented day cream for normal skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Shea Butter",
+   "Glyceryl Stearate",
+   "Fragrance",
+   "Linalool",
+   "Geraniol",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "normal"
+  ],
+  "rating": 3.43,
+  "reviews": [
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 4,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-046",
+  "name": "Rose Day Cream (Travel)",
+  "brand": "Lumera",
+  "price": 24.36,
+  "category": "Moisturizer",
+  "description": "Lightly scented day cream for normal skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Shea Butter",
+   "Glyceryl Stearate",
+   "Fragrance",
+   "Linalool",
+   "Geraniol",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "normal"
+  ],
+  "rating": 3.29,
+  "reviews": [
+   {
+    "skin_type": "dry",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Nice texture, would repurchase."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 3,
+    "text": "Noticed a difference after a few weeks."
+   },
+   {
+    "skin_type": "combination",
+    "rating": 4,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   }
+  ],
+  "synthetic": true
+ },
+ {
+  "id": "demo-047",
+  "name": "Rose Day Cream (Plus)",
+  "brand": "Aquila",
+  "price": 18.84,
+  "category": "Moisturizer",
+  "description": "Lightly scented day cream for normal skin.",
+  "ingredients_raw": [
+   "Aqua",
+   "Glycerin",
+   "Shea Butter",
+   "Glyceryl Stearate",
+   "Fragrance",
+   "Linalool",
+   "Geraniol",
+   "Phenoxyethanol"
+  ],
+  "skin_types": [
+   "normal"
+  ],
+  "rating": 3.29,
+  "reviews": [
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "dry",
+    "rating": 3,
+    "text": "Works well for me."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 2,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Felt a bit irritating at first."
+   },
+   {
+    "skin_type": "oily",
+    "rating": 3,
+    "text": "Gentle and easy to use."
+   },
+   {
+    "skin_type": "sensitive",
+    "rating": 3,
+    "text": "Not for me."
+   },
+   {
+    "skin_type": "normal",
+    "rating": 4,
+    "text": "Gentle and easy to use."
+   }
+  ],
+  "synthetic": true
+ }
+]
