@@ -2,12 +2,14 @@ services:
   glowguard:
     build: .
     ports: ["8000:8000"]
-    volumes: ["hfcache:/root/.cache/huggingface"]   # keep the downloaded dataset between restarts
+    volumes: ["hfcache:/root/.cache/huggingface"]     # keeps the HF metadata download between restarts (image/extras enrichment only)
     environment:
-      GLOWGUARD_SOURCE: ${GLOWGUARD_SOURCE:-demo}       # demo | hf
-      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}         # optional: LLM-grounded explanations
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}        # optional: Claude-written explanations
+      GLOWGUARD_LLM_MODEL: ${GLOWGUARD_LLM_MODEL:-claude-sonnet-5-5}   # e.g. claude-haiku-5-5 for cheaper explanations
+      GLOWGUARD_LLM_ENABLED: ${GLOWGUARD_LLM_ENABLED:-1}
+      GLOWGUARD_HF_ENRICH: ${GLOWGUARD_HF_ENRICH:-0}   # 1 = fetch HF image/extras metadata (the UI does not display photos)
+      HF_TOKEN: ${HF_TOKEN:-}                          # optional; put it in .env, never in this file
       GLOWGUARD_RATE_LIMIT: ${GLOWGUARD_RATE_LIMIT:-30}
-      HF_TOKEN: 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
 
 volumes:
   hfcache:

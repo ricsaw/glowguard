@@ -8,7 +8,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-from . import config, conflicts, explainer, extractor, ingest
+from . import config, conflicts, explainer, extractor, ingest, llm
 from .matcher import ProductIndex
 from .schemas import ProfileIn
 
@@ -50,8 +50,15 @@ def get_index() -> ProductIndex:
 def health():
     idx = get_index()
     return {"status": "ok", "products": len(idx.products), "source": state.source,
-            "has_prices": any(p["price"] is not None for p in idx.products),
-            "llm": bool(config.ANTHROPIC_API_KEY), "embedder": config.EMBEDDER}
+            "images": sum(1 for p in idx.products if p.get("image_url")), "data_stats": dict(ingest.STATS),
+            "llm": llm.available(), "llm_model": config.LLM_MODEL if llm.available() else None, "llm_stats": dict(llm.stats),
+            "embedder": config.EMBEDDER}
+
+
+@app.post("/api/llm/check")
+def llm_check():
+    """Confirms the Anthropic key and model work (tiny call). Rate limited like other POSTs."""
+    return llm.ping()
 
 
 @app.get("/api/rules")
@@ -61,27 +68,27 @@ def rules():
 
 @app.post("/api/profile")
 def profile(body: ProfileIn):
-    prof = extractor.build_profile(body.free_text, body.skin_type, body.concerns, body.budget, body.routine)
+    prof = extractor.build_profile(body.free_text, body.skin_type, body.concerns, body.routine)
     return {"profile": prof, "routine_conflicts": conflicts.check_routine(prof["routine"]), "disclaimer": config.DISCLAIMER}
 
 
 def _public(p: dict) -> dict:
-    return {k: p[k] for k in ("id", "name", "brand", "price", "category", "description", "ingredients_raw", "skin_types", "rating")} | {
-        "categories": p["categories"], "synthetic": p.get("synthetic", False)}
+    return {k: p[k] for k in ("id", "name", "brand", "category", "routine_step", "description", "ingredients_raw", "key_actives",
+                              "flagged", "scores", "suits", "skin_types", "flags", "image_url", "extras")} | {"categories": p["categories"]}
 
 
 @app.post("/api/recommend")
 def recommend(body: ProfileIn):
     idx = get_index()
-    prof = extractor.build_profile(body.free_text, body.skin_type, body.concerns, body.budget, body.routine)
+    prof = extractor.build_profile(body.free_text, body.skin_type, body.concerns, body.routine)
     routine_conf = conflicts.check_routine(prof["routine"])
     res = idx.recommend(prof, top_k=body.top_k)
     recs = []
-    for rank, e in enumerate(res["ranked"]):
-        ex = explainer.explain(e["product"], prof, e["conflicts"], use_llm=rank < config.EXPLAIN_TOP_N)
+    explained = explainer.explain_many(res["ranked"], prof)
+    for e, ex in zip(res["ranked"], explained):
         recs.append({"product": _public(e["product"]), "score": e["score"], "conflicts": e["conflicts"],
                      "explanation": ex["explanation"], "routine_note": ex["routine_note"],
-                     "explanation_source": ex["source"], "grounded": ex["grounded"]})
+                     "explanation_source": ex["source"], "fallback_reason": ex["fallback_reason"], "grounded": ex["grounded"]})
     excluded = [{"product": _public(e["product"]), "conflicts": e["conflicts"]} for e in res["excluded"]]
     return {"profile": prof, "routine_conflicts": routine_conf, "recommendations": recs, "excluded": excluded,
             "disclaimer": config.DISCLAIMER}

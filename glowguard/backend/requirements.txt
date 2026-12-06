@@ -8,6 +8,5 @@ httpx>=0.27
 # optional features:
 #   pip install sentence-transformers faiss-cpu        # GLOWGUARD_EMBEDDER=st
 #   pip install anthropic                              # LLM-grounded explanations (ANTHROPIC_API_KEY)
-anthropic>=0.40
-datasets>=2.19                    # GLOWGUARD_SOURCE=hf (real dataset)
-pillow>=10
+anthropic>=0.40                   # Claude explanations (needs ANTHROPIC_API_KEY)
+huggingface_hub>=0.23            # optional image/extras enrichment from the HF dataset

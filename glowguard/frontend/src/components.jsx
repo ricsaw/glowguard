@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 
 export const SEVERITY = {
   avoid: { label: "Flagged: avoid", cls: "avoid" },
@@ -28,45 +28,59 @@ export function ConflictBanner({ title, report }) {
   );
 }
 
+const REASONS = {
+  error: "Claude was unavailable, so the template was used",
+  ungrounded: "Claude's text named an ingredient or number not in this product's record, so it was discarded",
+  claim_guard: "Claude's text made a claim we don't allow, so it was discarded",
+  invalid_output: "Claude's reply was unusable, so the template was used",
+};
+
+function ProductImage({ product }) {
+  const [failedUrl, setFailedUrl] = useState(null);
+  const url = product.image_url;
+  const valid = typeof url === "string" && (/^https:\/\//i.test(url) || /^\/(?!\/)/.test(url));
+  if (!valid || failedUrl === url) return null;   // no photo tile when there is no image (HF enrichment is off by default)
+  return <div className="product-image">
+    <img src={url} alt={product.name} loading="lazy" referrerPolicy="no-referrer" onError={() => setFailedUrl(url)} />
+  </div>;
+}
+
 export function ProductCard({ rec, excluded = false }) {
   const p = rec.product;
-  const s = SEVERITY[rec.conflicts.status];
+  const s = SEVERITY[rec.conflicts.status] || { label: "Check unavailable", cls: "caution" };
+  const ingredients = p.ingredients_raw || [];
   return (
     <article className={`card ${excluded ? "excluded" : ""}`}>
-      <header>
-        <div>
+      <div className="product-top">
+        <ProductImage product={p} />
+        <header>
+          <p className="eyebrow">{p.brand}</p>
           <h4>{p.name}</h4>
-          <p className="muted">{p.brand} · {p.category}{p.price != null && ` · $${p.price.toFixed(2)}`}</p>
-        </div>
-        <span className={`pill ${s.cls}`}>{s.label}</span>
-      </header>
-      {excluded ? (
-        <p className="muted">Excluded from your picks because it would conflict with your routine.</p>
-      ) : (
-        <>
-          <p>{rec.explanation}</p>
-          {rec.routine_note && <p className="note">{rec.routine_note}</p>}
-        </>
-      )}
-      {rec.conflicts.flags.length > 0 && (
-        <ul className="flags">
-          {rec.conflicts.flags.map((f, i) => (
-            <li key={i}><strong className={f.severity}>{f.severity}</strong> {f.reason}</li>
-          ))}
-        </ul>
-      )}
-      <details>
-        <summary>Ingredients ({p.ingredients_raw.length})</summary>
-        <p className="inci">{p.ingredients_raw.join(", ")}</p>
-        {p.categories.length > 0 && <p className="muted">Active categories found: {p.categories.map((c) => c.replace("_", " ")).join(", ")}</p>}
+          <p className="muted">{p.category}</p>
+        </header>
+      </div>
+      <span className={`pill ${s.cls}`}>{s.label}</span>
+      {excluded && <p className="muted">Excluded because of a routine conflict.</p>}
+      {rec.routine_note && <p className="note">{rec.routine_note}</p>}
+      {rec.conflicts.flags.length > 0 && <ul className="flags">
+        {rec.conflicts.flags.map((f, i) => <li key={i}><strong className={f.severity}>{f.severity}</strong> {f.reason}{!f.verified && <em className="unverified"> (rule not yet source-verified)</em>}</li>)}
+      </ul>}
+      {!excluded && <details className="product-details">
+        <summary>Why this was suggested</summary>
+        <p>{rec.explanation}</p>
+      </details>}
+      <details className="product-details">
+        <summary>Ingredients <span className="count">{ingredients.length}</span></summary>
+        <p className="inci">{ingredients.join(", ")}</p>
+        {p.categories?.length > 0 && <p className="muted">Active categories: {p.categories.map(c => c.replaceAll("_", " ")).join(", ")}</p>}
       </details>
-      {!excluded && (
-        <footer className="muted">
-          match score {rec.score.toFixed(2)} · explanation: {rec.explanation_source}
-          {rec.grounded ? " · ingredient claims verified against product record" : ""}
-          {p.synthetic ? " · demo product" : ""}
-        </footer>
-      )}
+      {!excluded && <details className="product-details technical">
+        <summary>Match details</summary>
+        <p className="muted">Match score: {Number(rec.score).toFixed(2)} ·{" "}
+          {rec.explanation_source === "llm"
+            ? "Explanation written by Claude; ingredient claims checked against the product record"
+            : `Explanation from template${REASONS[rec.fallback_reason] ? ` (${REASONS[rec.fallback_reason]})` : ""}${rec.grounded ? "; ingredient claims checked against the product record" : ""}`}</p>
+      </details>}
     </article>
   );
 }

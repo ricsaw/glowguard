@@ -37,9 +37,9 @@ def test_candidate_introduces_new_conflict():
     assert conflicts.check_candidate(routine, cand, "toner")["status"] == "avoid"
 
 
-def test_extractor_negation_and_budget():
+def test_extractor_negation_and_no_budget():
     p = extractor.build_profile("My skin is not oily, it's dry and sensitive. Budget under $25.")
-    assert "oily" not in p["skin_types"] and "dry" in p["skin_types"] and p["budget"] == 25.0
+    assert "oily" not in p["skin_types"] and "dry" in p["skin_types"] and "budget" not in p
 
 
 def test_validator_flags_fabricated_ingredient():
@@ -52,11 +52,12 @@ client = TestClient(app)
 
 
 def test_api_end_to_end():
-    assert client.get("/api/health").json()["products"] > 0
-    r = client.post("/api/recommend", json={"free_text": "oily skin, breakouts, I use retinol", "budget": 40}).json()
+    h = client.get("/api/health").json()
+    assert h["products"] == 573 and h["source"].startswith("csv:") and "has_prices" not in h
+    r = client.post("/api/recommend", json={"free_text": "oily skin, breakouts, I use retinol"}).json()
     assert r["recommendations"] and r["disclaimer"]
     assert all(x["grounded"] for x in r["recommendations"])
-    assert all(x["product"]["price"] <= 40 for x in r["recommendations"] if x["product"]["price"])
+    assert not any("price" in x["product"] for x in r["recommendations"])      # pricing is gone from the API
 
 
 def test_api_validation():

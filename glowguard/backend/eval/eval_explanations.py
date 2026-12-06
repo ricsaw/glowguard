@@ -7,8 +7,8 @@ from app.matcher import ProductIndex
 from app import explainer
 
 PROFILES = [
-    "oily skin, breakouts, under $30", "dry sensitive skin with redness", "combination skin, dark spots and dullness, I use retinol",
-    "normal skin, fine lines, budget $50", "sensitive skin, I use glycolic acid and vitamin c",
+    "oily skin, breakouts and blackheads", "dry sensitive skin with redness", "combination skin, dark spots and dullness, I use retinol",
+    "normal skin, fine lines, dark circles", "sensitive skin, I use glycolic acid and vitamin c",
 ]
 if __name__ == "__main__":
     idx = ProductIndex(ingest.load_products()[0]); total = ok = 0
